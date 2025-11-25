@@ -5,7 +5,6 @@ function App() {
   const [movies, setMovies] = useState([]);
   const [searchTerm, setSearchTerm] = useState('');
 
-  // 👇 MASUKKAN API KEY ANDA DI SINI 👇
   const API_URL = 'https://www.omdbapi.com/?apikey=e4a651fa'; 
 
   const searchMovies = async (title) => {
@@ -26,7 +25,6 @@ function App() {
 
   return (
     <div className="app">
-      {/* NAVBAR ALA NETFLIX */}
       <nav className="navbar">
         <div className="logo">Rekomendasi <span style={{fontSize:'12px', color:'white'}}>BY ARISTO</span></div>
         <div className="search-bar">
@@ -42,13 +40,11 @@ function App() {
         </div>
       </nav>
 
-      {/* HERO SECTION (JUDUL UTAMA) */}
       <div className="hero">
         <h2>Film, TV shows, and more</h2>
         <p>Watch anywhere. Cancel anytime.</p>
       </div>
 
-      {/* DAFTAR FILM */}
       <div className="movie-container">
         <h3 className="section-title">Inspired by Netflix</h3>
         <div className="movie-grid">
