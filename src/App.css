@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
 
-/* RESET & BASE */
 * {
   margin: 0;
   padding: 0;
@@ -8,14 +7,12 @@
 }
 
 body {
-  /* Gradasi Mewah (Deep Purple to Black) */
   background: radial-gradient(circle at top, #1a1a2e, #16213e, #000000); 
   color: white;
   font-family: 'Montserrat', sans-serif;
   min-height: 100vh;
 }
 
-/* ANIMASI MASUK (Fade In) */
 @keyframes fadeIn {
   from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
@@ -25,7 +22,6 @@ body {
   animation: fadeIn 1s ease-out;
 }
 
-/* NAVBAR KACA (Glassmorphism) */
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -34,7 +30,6 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
-  /* Efek Kaca Buram */
   background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
@@ -51,20 +46,19 @@ body {
   letter-spacing: 1px;
 }
 
-/* SEARCH BAR MEWAH */
 .search-bar {
   display: flex;
   align-items: center;
   background: rgba(0, 0, 0, 0.6);
   border: 1px solid rgba(255, 255, 255, 0.2);
   padding: 8px 15px;
-  border-radius: 50px; /* Bulat penuh */
+  border-radius: 50px;
   transition: 0.3s;
 }
 
 .search-bar:focus-within {
-  border-color: #e50914; /* Merah menyala saat diketik */
-  box-shadow: 0 0 15px rgba(229, 9, 20, 0.5); /* Efek Neon Glow */
+  border-color: #e50914;
+  box-shadow: 0 0 15px rgba(229, 9, 20, 0.5); 
 }
 
 .search-bar input {
@@ -91,11 +85,9 @@ body {
   color: white;
 }
 
-/* HERO SECTION */
 .hero {
   text-align: center;
   padding: 100px 20px;
-  /* Background pattern halus */
   background-image: linear-gradient(to bottom, transparent, #000), url("https://www.transparenttextures.com/patterns/cubes.png");
 }
 
@@ -103,7 +95,7 @@ body {
   font-size: 3.5rem;
   font-weight: 900;
   margin-bottom: 10px;
-  text-shadow: 0 0 20px rgba(229, 9, 20, 0.8); /* Teks Bersinar */
+  text-shadow: 0 0 20px rgba(229, 9, 20, 0.8); 
 }
 
 .hero p {
@@ -112,7 +104,6 @@ body {
   letter-spacing: 2px;
 }
 
-/* MOVIE CONTAINER */
 .movie-container {
   padding: 20px 5%;
 }
@@ -120,29 +111,26 @@ body {
 .section-title {
   font-size: 1.5rem;
   margin-bottom: 25px;
-  border-left: 5px solid #e50914; /* Aksen garis merah di kiri judul */
+  border-left: 5px solid #e50914; 
   padding-left: 15px;
 }
 
-/* GRID FILM */
 .movie-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 25px;
 }
 
-/* KARTU FILM ELEGAN */
 .movie-card {
   position: relative;
   border-radius: 12px;
   overflow: hidden;
-  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Animasi membal */
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
   box-shadow: 0 10px 20px rgba(0,0,0,0.5);
 }
 
 .movie-card:hover {
   transform: translateY(-15px) scale(1.02);
-  /* Border Emas saat hover */
   box-shadow: 0 0 20px rgba(255, 215, 0, 0.3), 0 20px 40px rgba(0,0,0,0.8); 
   border: 1px solid rgba(255, 215, 0, 0.5); 
 }
@@ -159,19 +147,17 @@ body {
   transition: 0.5s;
 }
 
-/* Efek Zoom Gambar saat Hover */
 .movie-card:hover img {
   transform: scale(1.1);
-  filter: brightness(1.2); /* Gambar jadi lebih terang */
+  filter: brightness(1.2); 
 }
 
-/* OVERLAY INFO */
 .overlay {
   position: absolute;
   bottom: 0;
   left: 0;
   right: 0;
-  background: linear-gradient(to top, #e50914 0%, transparent 100%); /* Gradasi merah di bawah */
+  background: linear-gradient(to top, #e50914 0%, transparent 100%); 
   padding: 20px 15px;
   opacity: 0;
   transform: translateY(20px);
@@ -193,12 +179,11 @@ body {
 .overlay p {
   font-size: 12px;
   font-weight: bold;
-  color: #ffd700; /* Tahun warna Emas */
+  color: #ffd700; 
 }
 
-/* RESPONSIVE */
 @media (max-width: 600px) {
   .hero h2 { font-size: 2rem; }
   .search-bar input { width: 150px; }
-  .movie-grid { grid-template-columns: repeat(2, 1fr); } /* 2 Kolom di HP */
+  .movie-grid { grid-template-columns: repeat(2, 1fr); } 
 }
